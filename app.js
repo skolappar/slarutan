@@ -235,7 +235,8 @@ function vikKlar() {
   if (ax === 'v') p.w /= 2; else p.h /= 2;
   p.folds++;
   if (p.folds >= 3) { rutanKlar(); return; }
-  speak(ax === 'v' ? ROST.vanster : ROST.uppat, true);
+  /* säg hur NÄSTA vikning ska svepas (vikningarna växlar: vänster, uppåt, vänster) */
+  speak(foldAxis() === 'v' ? ROST.vanster : ROST.uppat, true);
 }
 
 function rutanKlar() {
